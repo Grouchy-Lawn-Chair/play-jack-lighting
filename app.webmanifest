@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Jack Lighting • Boofu County",
+  "short_name": "Jack Lighting",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#03070d",
+  "theme_color": "#142521",
+  "icons": [
+    { "src": "jack-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "jack-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
